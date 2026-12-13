@@ -1,0 +1,6 @@
+ #!/bin/bash
+          yum update -y
+          yum install nginx -y
+          systemctl enable nginx
+          systemctl start nginx
+          echo "<h1>CISN73A Final - Application Deployment Success Screen - Kuo</h1>" > /usr/share/nginx/html/index.html
