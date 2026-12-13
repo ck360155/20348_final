@@ -7,7 +7,6 @@ DIAGRAM
 
 
 <img width="812" height="972" alt="cisn73a_final_diagram" src="https://github.com/user-attachments/assets/433c61e4-b41e-448e-9259-5989287308ce" />
-![Uploading image.png…]()
 
 
 DEPLOYMENT
